@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "change_id": "ralph-completion-20261201",
+  "status": "candidate",
+  "base_sha": "165cfe64e524033ac147cf732a040981ed404c34",
+  "branch": "skill/ralph-completion-20261201",
+  "objective": "Add a portable completion instruction skill and load it from the existing nontrivial practical execution protocol. No host-level enforcement or new executor claimed.",
+  "trigger_classes": [
+    "routing",
+    "executor semantics"
+  ],
+  "roles_before": [
+    {
+      "id": "routing",
+      "artifact": "BOOTSTRAP.md",
+      "role": "Conditional Ron OS loading and self-contained direct mode"
+    },
+    {
+      "id": "execution",
+      "artifact": "PROTOCOL.md",
+      "role": "Authorized execution and verification"
+    },
+    {
+      "id": "permission-gates",
+      "artifact": "PROTOCOL.md",
+      "role": "Live-source authorization and stop conditions"
+    },
+    {
+      "id": "queue",
+      "artifact": "Existing Phoenix active_execution_queue.py",
+      "role": "Existing task ownership and resource scheduling"
+    },
+    {
+      "id": "regression",
+      "artifact": ".github/workflows/continuity-guard.yml",
+      "role": "Required regression enforcement"
+    }
+  ],
+  "role_dispositions": [
+    {
+      "role_id": "routing",
+      "disposition": "PRESERVE",
+      "destination": "BOOTSTRAP.md"
+    },
+    {
+      "role_id": "execution",
+      "disposition": "PRESERVE",
+      "destination": "PROTOCOL.md"
+    },
+    {
+      "role_id": "permission-gates",
+      "disposition": "PRESERVE",
+      "destination": "PROTOCOL.md"
+    },
+    {
+      "role_id": "queue",
+      "disposition": "PRESERVE",
+      "destination": "Existing Phoenix active_execution_queue.py"
+    },
+    {
+      "role_id": "regression",
+      "disposition": "PRESERVE",
+      "destination": ".github/workflows/continuity-guard.yml"
+    }
+  ],
+  "capability_probes": [
+    {
+      "id": "existing-execution",
+      "class": "existing_capability",
+      "assertion": "Existing PROTOCOL execution and write/read-back rules remain intact."
+    },
+    {
+      "id": "contra-permission",
+      "class": "contra",
+      "assertion": "Skill explicitly stops on cancellation or revoked permissions, requires reconciliation before retry, and does not bypass existing authorization or claim completion from a checkpoint."
+    },
+    {
+      "id": "peripheral-direct",
+      "class": "peripheral",
+      "assertion": "BOOTSTRAP direct-mode selection and CI remain unchanged; ordinary factual questions do not activate the loop."
+    }
+  ],
+  "tests": [
+    {
+      "id": "portable-skill",
+      "class": "new_behavior",
+      "command": "Validate ZIP/frontmatter, compare Git blob SHA to portable SKILL.md and read the exact linked skill from candidate; inspect the existing protocol link.",
+      "expected": "Archive integrity, correct skill identity, matching bytes and an explicit practical-task load instruction. This validates delivery and routing text, not future model compliance."
+    },
+    {
+      "id": "unchanged-routing",
+      "class": "regression",
+      "command": "Review full base-to-head diff; run required continuity-guard workflow.",
+      "expected": "Only additive procedure, one protocol reference and manifest; all existing regressions pass."
+    }
+  ],
+  "unintended_capability_loss": [],
+  "known_intentional_losses": [],
+  "verification": {
+    "base_head_diff_reviewed": false,
+    "ci_result": "pending",
+    "readback": false
+  }
+}
