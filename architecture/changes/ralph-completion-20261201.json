@@ -4,10 +4,9 @@
   "status": "candidate",
   "base_sha": "165cfe64e524033ac147cf732a040981ed404c34",
   "branch": "skill/ralph-completion-20261201",
-  "objective": "Add a portable completion instruction skill and load it from the existing nontrivial practical execution protocol. No host-level enforcement or new executor claimed.",
+  "objective": "Distribute the portable Ralph completion skill implementing the already-authorized practical execution policy without modifying the existing runtime or claiming native stop-hook enforcement.",
   "trigger_classes": [
-    "routing",
-    "executor semantics"
+    "executor skill artifact"
   ],
   "roles_before": [
     {
@@ -84,22 +83,22 @@
     {
       "id": "portable-skill",
       "class": "new_behavior",
-      "command": "Validate ZIP/frontmatter, compare Git blob SHA to portable SKILL.md and read the exact linked skill from candidate; inspect the existing protocol link.",
-      "expected": "Archive integrity, correct skill identity, matching bytes and an explicit practical-task load instruction. This validates delivery and routing text, not future model compliance."
+      "command": "Validate ZIP/frontmatter, compare Git blob SHA with portable SKILL.md, and read back the candidate artifact.",
+      "expected": "Archive integrity, correct skill identity, matching bytes and explicit completion, correction, verification and stop rules. Artifact validation is not behavioral evidence."
     },
     {
       "id": "unchanged-routing",
       "class": "regression",
       "command": "Review full base-to-head diff; run required continuity-guard workflow.",
-      "expected": "Only additive procedure, one protocol reference and manifest; all existing regressions pass."
+      "expected": "Only additive skill and manifest; existing runtime hashes and regression checks preserved."
     }
   ],
   "unintended_capability_loss": [],
   "known_intentional_losses": [],
   "verification": {
-    "base_head_diff_reviewed": true,
+    "base_head_diff_reviewed": false,
     "ci_result": "pending",
-    "readback": true,
-    "notes": "Full main-to-candidate diff verified: only an additive skill, one protocol reference and this manifest. Candidate skill Git blob matches validated portable ZIP; exact existing protocol preserved. Earlier candidate workflow failed because protocol and manifest were in separate push ranges; both are present in the complete PR diff. No behavior-enforcement claim."
+    "readback": false,
+    "notes": "Removed experimental protocol reference to retain exact previously behavior-tested runtime. Global custom instructions already request automatic practical-task completion."
   }
 }
