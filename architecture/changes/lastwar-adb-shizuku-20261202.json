@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "change_id": "lastwar-adb-shizuku-20261202",
-  "status": "candidate",
+  "status": "promoted",
   "base_sha": "3337b6a65837a8e6f2615063b5939ba70c1168fe",
   "branch": "fix/lastwar-adb-shizuku-20261202",
   "objective": "Synchronize Last War documentation with the already deployed exact A55 same-device alias resolver; prevent false rejection of a single physical phone without weakening existing runtime gates.",
@@ -102,8 +102,10 @@
   "known_intentional_losses": [],
   "verification": {
     "base_head_diff_reviewed": true,
-    "ci_result": "pending",
+    "ci_result": "success",
     "readback": true,
-    "note": "Documentation synchronization only; installed runtime resolver and its existing protections were not changed. Candidate manifest added after initial documentation-only PR was rejected by architecture check, before promotion. Full base-to-candidate skill comparison confirms exactly the two intended preflight/recovery lines differ. Live prompt compose read-back passed; original exact prompt backed up. Candidate CI was blocked by per-push manifest requirement; package the skill and manifest in one atomic candidate commit."
+    "note": "Documentation synchronization only; installed runtime resolver and its existing protections were not changed. Candidate manifest added after initial documentation-only PR was rejected by architecture check, before promotion. Full base-to-candidate skill comparison confirms exactly the two intended preflight/recovery lines differ. Live prompt compose read-back passed; original exact prompt backed up. Candidate CI was blocked by per-push manifest requirement; package the skill and manifest in one atomic candidate commit.",
+    "candidate_ci_run": 46817519733,
+    "candidate_sha": "ca0dc30894cc11185b3211380c84b976dc3e2a42"
   }
 }
