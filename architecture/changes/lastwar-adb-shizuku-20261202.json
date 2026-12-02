@@ -101,9 +101,9 @@
   "unintended_capability_loss": [],
   "known_intentional_losses": [],
   "verification": {
-    "base_head_diff_reviewed": false,
+    "base_head_diff_reviewed": true,
     "ci_result": "pending",
     "readback": true,
-    "note": "Documentation synchronization only; installed runtime resolver and its existing protections were not changed. Candidate manifest added after initial documentation-only PR was rejected by architecture check, before promotion."
+    "note": "Documentation synchronization only; installed runtime resolver and its existing protections were not changed. Candidate manifest added after initial documentation-only PR was rejected by architecture check, before promotion. Full base-to-candidate skill comparison confirms exactly the two intended preflight/recovery lines differ. Live prompt compose read-back passed; original exact prompt backed up. Candidate CI was blocked by per-push manifest requirement; package the skill and manifest in one atomic candidate commit."
   }
 }
