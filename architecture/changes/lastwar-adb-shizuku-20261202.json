@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "change_id": "lastwar-adb-shizuku-20261202",
+  "status": "promoted",
+  "base_sha": "3337b6a65837a8e6f2615063b5939ba70c1168fe",
+  "branch": "fix/lastwar-adb-shizuku-20261202",
+  "objective": "Synchronize Last War documentation with the already deployed exact A55 same-device alias resolver; prevent false rejection of a single physical phone without weakening existing runtime gates.",
+  "trigger_classes": [
+    "executor_semantics",
+    "skill_documentation"
+  ],
+  "roles_before": [
+    {
+      "id": "preflight",
+      "artifact": "skills/last-war.md"
+    },
+    {
+      "id": "safety",
+      "artifact": "skills/last-war.md"
+    },
+    {
+      "id": "owner_routing",
+      "artifact": "skills/last-war.md"
+    },
+    {
+      "id": "game_contract",
+      "artifact": "skills/last-war.md"
+    },
+    {
+      "id": "recovery",
+      "artifact": "skills/last-war.md"
+    },
+    {
+      "id": "evidence",
+      "artifact": "skills/last-war.md"
+    }
+  ],
+  "role_dispositions": [
+    {
+      "role_id": "preflight",
+      "disposition": "PRESERVE",
+      "destination": "skills/last-war.md"
+    },
+    {
+      "role_id": "safety",
+      "disposition": "PRESERVE",
+      "destination": "skills/last-war.md"
+    },
+    {
+      "role_id": "owner_routing",
+      "disposition": "PRESERVE",
+      "destination": "skills/last-war.md"
+    },
+    {
+      "role_id": "game_contract",
+      "disposition": "PRESERVE",
+      "destination": "skills/last-war.md"
+    },
+    {
+      "role_id": "recovery",
+      "disposition": "PRESERVE",
+      "destination": "skills/last-war.md"
+    },
+    {
+      "role_id": "evidence",
+      "disposition": "PRESERVE",
+      "destination": "skills/last-war.md"
+    }
+  ],
+  "capability_probes": [
+    {
+      "id": "exact_alias",
+      "class": "existing_capability",
+      "assertion": "Installed resolver returns one serial only for fresh identical hardware and boot IDs and unchanged transport list; live A55 returns 127.0.0.1:5555."
+    },
+    {
+      "id": "different_identity",
+      "class": "contra",
+      "assertion": "Different serial or boot ID, additional/foreign/offline alias or changed transport ID fails existing resolver; remaining gates unchanged."
+    },
+    {
+      "id": "gameplay_preserved",
+      "class": "peripheral",
+      "assertion": "Whole gameplay dispatch, ownership, call/thermal/display0/AppOps and checkpoint text remain unchanged outside two identity sentences."
+    }
+  ],
+  "tests": [
+    {
+      "id": "live_identity",
+      "class": "new_behavior",
+      "command": "On Phoenix: timeout 20 python3 ~/.local/opt/ron-phone-agent/adb_same_device.py; read-only lastwar_nudge_runner.phone_launch_gate()",
+      "expected": "Selected 127.0.0.1:5555; ready on current idle phone."
+    },
+    {
+      "id": "identity_regression",
+      "class": "regression",
+      "command": "Run existing 11 pure Identity tests in adb-same-device-candidate-20261129.2jTLT0/test_adb_same_device.py against installed adb_same_device module; cd ~/lastwar-collector/scheduling && python3 -m unittest -q test_lastwar_nudge_runner",
+      "expected": "11/11 and 30/30 pass."
+    }
+  ],
+  "unintended_capability_loss": [],
+  "known_intentional_losses": [],
+  "verification": {
+    "base_head_diff_reviewed": true,
+    "ci_result": "success",
+    "readback": true,
+    "note": "Documentation synchronization only; installed runtime resolver and its existing protections were not changed. Candidate manifest added after initial documentation-only PR was rejected by architecture check, before promotion. Full base-to-candidate skill comparison confirms exactly the two intended preflight/recovery lines differ. Live prompt compose read-back passed; original exact prompt backed up. Candidate CI was blocked by per-push manifest requirement; package the skill and manifest in one atomic candidate commit.",
+    "candidate_ci_run": 46817519733,
+    "candidate_sha": "ca0dc30894cc11185b3211380c84b976dc3e2a42"
+  }
+}
