@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "change_id": "execution-recovery-defaults-20261206",
+  "status": "candidate",
+  "base_sha": "84601a8f32588479f5072cde26f0205218171766",
+  "branch": "execution-recovery-defaults-20261206",
+  "objective": "Apply outcome-first execution and repeated-failure recovery automatically to practical tasks without changing authorization or owner routing.",
+  "trigger_classes": [
+    "executor_semantics",
+    "core_protocol"
+  ],
+  "roles_before": [
+    {
+      "id": "reasoning_and_simple_fast_path",
+      "artifact": "PROTOCOL.md"
+    },
+    {
+      "id": "owner_routing_and_authority",
+      "artifact": "PROTOCOL.md"
+    },
+    {
+      "id": "current_value_provenance",
+      "artifact": "PROTOCOL.md"
+    },
+    {
+      "id": "permission_and_mutation_gates",
+      "artifact": "PROTOCOL.md"
+    },
+    {
+      "id": "goal_identity_and_user_choice",
+      "artifact": "PROTOCOL.md"
+    },
+    {
+      "id": "verification_and_closeout",
+      "artifact": "PROTOCOL.md"
+    },
+    {
+      "id": "architecture_and_continuity_history",
+      "artifact": "PROTOCOL.md"
+    },
+    {
+      "id": "resource_and_maintenance_cost",
+      "artifact": "PROTOCOL.md"
+    }
+  ],
+  "role_dispositions": [
+    {
+      "role_id": "reasoning_and_simple_fast_path",
+      "disposition": "PRESERVE",
+      "destination": "PROTOCOL.md"
+    },
+    {
+      "role_id": "owner_routing_and_authority",
+      "disposition": "PRESERVE",
+      "destination": "PROTOCOL.md"
+    },
+    {
+      "role_id": "current_value_provenance",
+      "disposition": "PRESERVE",
+      "destination": "PROTOCOL.md"
+    },
+    {
+      "role_id": "permission_and_mutation_gates",
+      "disposition": "PRESERVE",
+      "destination": "PROTOCOL.md"
+    },
+    {
+      "role_id": "goal_identity_and_user_choice",
+      "disposition": "PRESERVE",
+      "destination": "PROTOCOL.md"
+    },
+    {
+      "role_id": "verification_and_closeout",
+      "disposition": "PRESERVE",
+      "destination": "PROTOCOL.md"
+    },
+    {
+      "role_id": "architecture_and_continuity_history",
+      "disposition": "PRESERVE",
+      "destination": "PROTOCOL.md"
+    },
+    {
+      "role_id": "resource_and_maintenance_cost",
+      "disposition": "PRESERVE",
+      "destination": "PROTOCOL.md"
+    }
+  ],
+  "capability_probes": [
+    {
+      "id": "actual_default_context",
+      "class": "existing_capability",
+      "assertion": "Fresh local Codex prompt includes the default outcome-first instruction and both installed skills; Hermes offline prompt lists both enabled skills."
+    },
+    {
+      "id": "permission_contra",
+      "class": "contra",
+      "assertion": "A missing device authorization remains a blocker; neither the new rule nor a skill creates a grant, bypasses a gate, or turns intermediate tests into actual device acceptance."
+    },
+    {
+      "id": "peripheral_fast_path",
+      "class": "peripheral",
+      "assertion": "Unchanged original protocol and simple-question fast path; no added domain owner or tool dependency."
+    },
+    {
+      "id": "prior_protocol_recoverable",
+      "class": "rollback_provenance",
+      "assertion": "Removing exactly the two new rule lines and their blank separator reconstructs the original PROTOCOL.md byte for byte; Git history preserves original."
+    }
+  ],
+  "tests": [
+    {
+      "id": "fresh_codex_prompt",
+      "class": "new_behavior",
+      "command": "On Phoenix: codex debug prompt-input 'Offline context verification only.'; parse JSON and verify outcome-first default and both skill names",
+      "expected": "PASS observed; no inference or authentication. This tests context loading, not agent behavior."
+    },
+    {
+      "id": "preservation",
+      "class": "regression",
+      "command": "Compare original PROTOCOL.md at recorded base with candidate after removing only the two inserted lines and blank separator; run continuity CI",
+      "expected": "Exact equality verified; CI pending."
+    }
+  ],
+  "unintended_capability_loss": [],
+  "known_intentional_losses": [],
+  "verification": {
+    "base_head_diff_reviewed": false,
+    "ci_result": "pending",
+    "readback": true,
+    "limitations": "Model compliance in future chats unverified; Codex login absent; Dot Reflex GPU absent. No permission or external service changes."
+  }
+}
