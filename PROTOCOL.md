@@ -64,6 +64,9 @@ When a stable repeated real-world action can be triggered by time/event instead 
 Current owners stay short. Before destructive replacement/compaction of continuity-relevant material, preserve the displaced version in archive/Git history and inspect the diff for lost state, changed numbers/triggers/units/provenance, or orphaned active work. Archive is not runtime state; consult it only for explicit continuity recovery or when current ownership is unexpectedly incomplete.
 
 ## Failure-driven architecture changes
+For practical tasks, automatically apply Craft Goal (observable original finish line), Systematic Debugging (root cause before fixes), and verification-before-completion; use installed skills where available, Codex Goals for authorized authenticated long-running coding, and Dot Reflex only when its real runtime is available, otherwise use an explicit self-check.
+After two attempts without material progress, switch to a different authorized route or decisive test; after three failed fixes, reconsider the approach. Never replace the original acceptance criterion with intermediate artifacts, repeat unchanged diagnostics, or bypass access/stop/usage limits; finish available useful work and state only verified outcomes and irreducible blockers.
+
 Fix the concrete failure first. Add a new runtime rule only for a repeated failure class or one clearly high-severity generalizable failure **and only when the added rule is <=2 lines and has a test capable of failing independently of the rule text**. Otherwise record the incident/test case without growing runtime policy.
 
 ## Stop
