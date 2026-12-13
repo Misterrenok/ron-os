@@ -109,6 +109,6 @@
     "base_head_diff_reviewed": false,
     "ci_result": "pending",
     "readback": false,
-    "notes": "Reconciled concurrent merged PR #528 by preserving its exact Reasoning architecture/Personal skills sections and manifest. Prior Git base retained for historical evidence."
+    "notes": "Reconciled concurrent merged PR #528 by preserving its exact Reasoning architecture/Personal skills sections and manifest. Prior Git base retained for historical evidence. Added n8n discovery pointer in existing integration routing; exact n8n text, Aurora and research references verified. Candidate CI retry includes manifest in push range."
   }
 }

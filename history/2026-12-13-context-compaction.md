@@ -9,3 +9,4 @@ Base: `6ba51dc82c495a64aff91b75479c1ab279532820`. Exact pre-change files remain 
 - ARCHIVE_EVIDENCE: old September nutrition checkpoint (all exact quantities, schedules, authorization and failed write attempt) retained in base Git; current owner carries later execution/design/permission state. Old scoped permission remains recoverable but cannot be generalized. Kept dated nonexecution and provenance in runtime index.
 - OWNER: Neon quota/idle-poll incident retained in `projects/lifeup-system.md`, including exact PR #110, CI, deploy, and later recovery; no current status inferred. Original exact text remains in Git base.
 - PRESERVE: concurrent PR #528 already compacted reasoning/skills narration. Its exact resulting two sections and architecture manifest are retained byte-for-byte from the current base; no overlapping rewrite or reverted change.
+- DISCOVERY: n8n reference is linked from the existing integrations entry as well as CURRENT; no new orchestration.

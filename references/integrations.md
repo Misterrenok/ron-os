@@ -3,6 +3,8 @@
 Purpose: stable routing/connector notes only. This file does not own mutable user/app state and must not duplicate domain policy.
 
 ## Domain-package relation
+For Phoenix n8n work, read `references/n8n-integration.md` for exact verified REST/MCP/webhook and typed-tool routes, limitations and recovery; refresh the live service as needed.
+
 `references/domain-routing.md` decides which skills, owners and live surfaces are needed for a request. Plugins/MCP/browser integrations are live owners or executors only for the claim classes listed below; they are not general memory and do not replace domain rationale/current fallback.
 
 ## Global live-mutation gate
