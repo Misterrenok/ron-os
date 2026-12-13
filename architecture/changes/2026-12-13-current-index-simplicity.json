@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "change_id": "2026-12-13-current-index-simplicity",
-  "status": "candidate",
+  "status": "promoted",
   "base_sha": "6ba51dc82c495a64aff91b75479c1ab279532820",
   "branch": "simplicity/current-index-20261213",
   "objective": "Remove historical test narration and duplicated instructions from the conditional runtime index; retain active state, limitations and exact recoverability without changing routing or authority.",
@@ -115,9 +115,20 @@
   "known_intentional_losses": [],
   "unintended_capability_loss": [],
   "verification": {
-    "base_head_diff_reviewed": false,
-    "ci_result": "pending",
-    "readback": false
+    "base_head_diff_reviewed": true,
+    "ci_result": "success",
+    "readback": true,
+    "candidate_sha": "5af9f0569bc582ef15ff55dc6f9f355de887b5fd",
+    "candidate_ci_runs": [
+      49085911471,
+      49085908390,
+      49085911486,
+      49085908376
+    ],
+    "local_continuity_steps": "20/20",
+    "scope": "Byte-identical unaffected CURRENT sections; exact archive and remote CURRENT bytes verified; five frozen runtime paths untouched. No new model behavioral pass claimed.",
+    "runtime_bytes_before": 52700,
+    "runtime_bytes_after": 35152
   },
   "continuity_disposition": {
     "archive_source": "https://github.com/Misterrenok/ron-os/blob/6ba51dc82c495a64aff91b75479c1ab279532820/CURRENT.md#reasoning-architecture",
