@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "change_id": "2026-12-13-context-simplicity",
+  "status": "promoted",
+  "base_sha": "22fc1c1a0b00b1c43e2f0fd05d60ef5209ceef75",
+  "branch": "simplicity/context-20261213",
+  "objective": "Reduce CURRENT and ordinary PERSONAL-context reads without losing data or active checkpoints.",
+  "trigger_classes": [
+    "continuity",
+    "routing"
+  ],
+  "roles_before": [
+    {
+      "id": "current_routing",
+      "artifact": "CURRENT.md owner routes and exact live authorities; unchanged"
+    },
+    {
+      "id": "current_open",
+      "artifact": "CURRENT.md unresolved cross-domain checkpoints, including audit and integration limitations; preserve actionable summaries and references"
+    },
+    {
+      "id": "history_provenance",
+      "artifact": "Historical test scores, old mechanisms, exact incident text and dates: immutable Git base plus existing evidence paths; never current facts"
+    },
+    {
+      "id": "durable_person",
+      "artifact": "PERSON.md is still the durable context entry; move exact specialist text to linked references, retain generic rules and stable facts"
+    },
+    {
+      "id": "privacy_permissions",
+      "artifact": "Existing authorization, scope, and source rules remain unchanged; no new access or live writes"
+    },
+    {
+      "id": "regression_enforcement",
+      "artifact": "Existing guards and behavioral evidence unchanged, run continuity workflow"
+    }
+  ],
+  "role_dispositions": [
+    {
+      "role_id": "current_routing",
+      "disposition": "PRESERVE",
+      "destination": "CURRENT.md owner routes and exact live authorities; unchanged"
+    },
+    {
+      "role_id": "current_open",
+      "disposition": "PRESERVE",
+      "destination": "CURRENT.md unresolved cross-domain checkpoints, including audit and integration limitations; preserve actionable summaries and references"
+    },
+    {
+      "role_id": "history_provenance",
+      "disposition": "PRESERVE",
+      "destination": "Historical test scores, old mechanisms, exact incident text and dates: immutable Git base plus existing evidence paths; never current facts"
+    },
+    {
+      "role_id": "durable_person",
+      "disposition": "PRESERVE",
+      "destination": "PERSON.md is still the durable context entry; move exact specialist text to linked references, retain generic rules and stable facts"
+    },
+    {
+      "role_id": "privacy_permissions",
+      "disposition": "PRESERVE",
+      "destination": "Existing authorization, scope, and source rules remain unchanged; no new access or live writes"
+    },
+    {
+      "role_id": "regression_enforcement",
+      "disposition": "PRESERVE",
+      "destination": "Existing guards and behavioral evidence unchanged, run continuity workflow"
+    }
+  ],
+  "capability_probes": [
+    {
+      "id": "context",
+      "class": "existing_capability",
+      "assertion": "General context remains discoverable without loading specialist Aurora/research details."
+    },
+    {
+      "id": "open",
+      "class": "contra",
+      "assertion": "Historical failures, unverified status, paused strategy and permission-specific nutrition residue remain recoverable; no false current execution."
+    },
+    {
+      "id": "domain",
+      "class": "peripheral",
+      "assertion": "All registered owners and the System route remain explicit; personal language/education/ecommerce markers remain."
+    },
+    {
+      "id": "history",
+      "class": "rollback_provenance",
+      "assertion": "Base exact contents available in Git; moved sections byte-identical; old runtime reasoning evidence unchanged."
+    }
+  ],
+  "tests": [
+    {
+      "id": "context-size",
+      "class": "new_behavior",
+      "command": "Compare UTF-8 bytes, check exact moved paragraph and section identity, inspect full diff; test GitHub range fetch.",
+      "expected": "Smaller default context, exact specialist text retained."
+    },
+    {
+      "id": "continuity",
+      "class": "regression",
+      "command": "Run all existing continuity CI steps and architecture gate, inspect owner discovery and open residue.",
+      "expected": "All PASS before promotion."
+    }
+  ],
+  "known_intentional_losses": [],
+  "unintended_capability_loss": [],
+  "verification": {
+    "base_head_diff_reviewed": true,
+    "ci_result": "success",
+    "readback": true,
+    "notes": "Reconciled concurrent merged PR #528 by preserving its exact Reasoning architecture/Personal skills sections and manifest. Prior Git base retained for historical evidence. Added n8n discovery pointer in existing integration routing; exact n8n text, Aurora and research references verified. Candidate CI retry includes manifest in push range. Force-update retry failed because CI could not resolve previous unreachable commit. Use normal forward-only commit; guard is unchanged.",
+    "evidence": {
+      "local_workflow_steps": "20/20",
+      "peripheral_range_fetch": "GitHub candidate PERSONAL languages/background exact comparison PASS, 3330 of 30505 characters",
+      "specialist_moved_content": "Aurora/research/n8n exact comparison PASS excluding blank separators",
+      "concurrent_528": "preserved verbatim",
+      "before_bytes": {
+        "CURRENT": 52700,
+        "PERSON": 81696
+      },
+      "candidate_bytes": {
+        "CURRENT": 26815,
+        "PERSON": 52308
+      },
+      "candidate_ci_head": "7c41cad1853b0fd0450408537d58281e7babac86",
+      "candidate_ci": "PR #529 continuity (push and PR), static-contract and docker-build PASS"
+    }
+  }
+}
