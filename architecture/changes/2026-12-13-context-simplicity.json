@@ -106,9 +106,23 @@
   "known_intentional_losses": [],
   "unintended_capability_loss": [],
   "verification": {
-    "base_head_diff_reviewed": false,
+    "base_head_diff_reviewed": true,
     "ci_result": "pending",
-    "readback": false,
-    "notes": "Reconciled concurrent merged PR #528 by preserving its exact Reasoning architecture/Personal skills sections and manifest. Prior Git base retained for historical evidence. Added n8n discovery pointer in existing integration routing; exact n8n text, Aurora and research references verified. Candidate CI retry includes manifest in push range."
+    "readback": true,
+    "notes": "Reconciled concurrent merged PR #528 by preserving its exact Reasoning architecture/Personal skills sections and manifest. Prior Git base retained for historical evidence. Added n8n discovery pointer in existing integration routing; exact n8n text, Aurora and research references verified. Candidate CI retry includes manifest in push range. Force-update retry failed because CI could not resolve previous unreachable commit. Use normal forward-only commit; guard is unchanged.",
+    "evidence": {
+      "local_workflow_steps": "20/20",
+      "peripheral_range_fetch": "GitHub candidate PERSONAL languages/background exact comparison PASS, 3330 of 30505 characters",
+      "specialist_moved_content": "Aurora/research/n8n exact comparison PASS excluding blank separators",
+      "concurrent_528": "preserved verbatim",
+      "before_bytes": {
+        "CURRENT": 52700,
+        "PERSON": 81696
+      },
+      "candidate_bytes": {
+        "CURRENT": 26815,
+        "PERSON": 52308
+      }
+    }
   }
 }
