@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "change_id": "2026-12-13-context-simplicity",
-  "status": "candidate",
+  "status": "promoted",
   "base_sha": "22fc1c1a0b00b1c43e2f0fd05d60ef5209ceef75",
   "branch": "simplicity/context-20261213",
   "objective": "Reduce CURRENT and ordinary PERSONAL-context reads without losing data or active checkpoints.",
@@ -107,7 +107,7 @@
   "unintended_capability_loss": [],
   "verification": {
     "base_head_diff_reviewed": true,
-    "ci_result": "pending",
+    "ci_result": "success",
     "readback": true,
     "notes": "Reconciled concurrent merged PR #528 by preserving its exact Reasoning architecture/Personal skills sections and manifest. Prior Git base retained for historical evidence. Added n8n discovery pointer in existing integration routing; exact n8n text, Aurora and research references verified. Candidate CI retry includes manifest in push range. Force-update retry failed because CI could not resolve previous unreachable commit. Use normal forward-only commit; guard is unchanged.",
     "evidence": {
@@ -122,7 +122,9 @@
       "candidate_bytes": {
         "CURRENT": 26815,
         "PERSON": 52308
-      }
+      },
+      "candidate_ci_head": "7c41cad1853b0fd0450408537d58281e7babac86",
+      "candidate_ci": "PR #529 continuity (push and PR), static-contract and docker-build PASS"
     }
   }
 }
