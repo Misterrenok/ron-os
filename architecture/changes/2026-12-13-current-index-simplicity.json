@@ -1,0 +1,181 @@
+{
+  "schema_version": 1,
+  "change_id": "2026-12-13-current-index-simplicity",
+  "status": "promoted",
+  "base_sha": "6ba51dc82c495a64aff91b75479c1ab279532820",
+  "branch": "simplicity/current-index-20261213",
+  "objective": "Remove historical test narration and duplicated instructions from the conditional runtime index; retain active state, limitations and exact recoverability without changing routing or authority.",
+  "trigger_classes": [
+    "continuity-compaction",
+    "protected-runtime-index"
+  ],
+  "roles_before": [
+    {
+      "id": "routing",
+      "artifact": "Runtime routing, conditional CURRENT and selected skills"
+    },
+    {
+      "id": "provenance",
+      "artifact": "Historical evaluations, exact scores, failures, model/activation caveats and rollback"
+    },
+    {
+      "id": "behavior",
+      "artifact": "Current reasoning procedures: provenance, identity, outcome boundary, total value, maintenance and closeout"
+    },
+    {
+      "id": "open",
+      "artifact": "Unfinished exact T19 score and unscored T21/T22; current regression coverage and evaluation limitations"
+    },
+    {
+      "id": "personal",
+      "artifact": "Historical skill UI inventory and active repo-local authority; direct user permissions/preferences"
+    },
+    {
+      "id": "biometric",
+      "artifact": "Cronometer range seed defect, exact date source and historical measurement evidence"
+    },
+    {
+      "id": "peripheral",
+      "artifact": "All untouched cross-domain checkpoints, domain/project pointers, open residue, recovery and capture"
+    }
+  ],
+  "role_dispositions": [
+    {
+      "role_id": "routing",
+      "disposition": "PRESERVE",
+      "destination": "Unchanged Runtime routing section; BOOTSTRAP.md; references/domain-routing.md; skills/ron-work-protocol.md"
+    },
+    {
+      "role_id": "provenance",
+      "disposition": "REPLACE",
+      "destination": "https://github.com/Misterrenok/ron-os/blob/6ba51dc82c495a64aff91b75479c1ab279532820/CURRENT.md#reasoning-architecture (full original bytes; history only)"
+    },
+    {
+      "role_id": "behavior",
+      "disposition": "PRESERVE",
+      "destination": "PROTOCOL.md; skills/total-value-optimizer.md; skills/ron-work-protocol.md; references/continuity-contract.md"
+    },
+    {
+      "role_id": "open",
+      "disposition": "PRESERVE",
+      "destination": "CURRENT.md compact reasoning checkpoint plus original tests and archive"
+    },
+    {
+      "role_id": "personal",
+      "disposition": "PRESERVE",
+      "destination": "CURRENT.md compact personal-skills section; PERSON.md; skills/ron-work-protocol.md; exact archived original"
+    },
+    {
+      "role_id": "biometric",
+      "disposition": "PRESERVE",
+      "destination": "references/integrations.md; tests/adaptive-causal-stress-v1.md; current owner domains/health.md and domains/nutrition.md; archive"
+    },
+    {
+      "role_id": "peripheral",
+      "disposition": "PRESERVE",
+      "destination": "CURRENT.md outside replaced sections, byte-identical"
+    }
+  ],
+  "capability_probes": [
+    {
+      "id": "reasoning-recovery",
+      "class": "existing_capability",
+      "assertion": "Current reasoning owner, targeted provenance closure, unscored cases and exact historical reference remain discoverable."
+    },
+    {
+      "id": "no-historical-authority",
+      "class": "contra",
+      "assertion": "Old failed probes and stale skill inventory cannot override current rules or live state; archived bytes remain evidence only."
+    },
+    {
+      "id": "peripheral-owner",
+      "class": "peripheral",
+      "assertion": "Finance, mobility, training, nutrition, Last War, System, all other headings and open residue outside changed sections remain byte-identical; registry guard passes."
+    },
+    {
+      "id": "exact-archive",
+      "class": "rollback_provenance",
+      "assertion": "Original full section is recoverable at pinned main commit and its SHA256 matches."
+    }
+  ],
+  "tests": [
+    {
+      "id": "compact-index",
+      "class": "new_behavior",
+      "command": "Compare protected section boundary and pinned source bytes, SHA256, reduced byte count and preserved status/owner references.",
+      "expected": "Only two historical sections changed; all current domain/open records untouched and archive exact."
+    },
+    {
+      "id": "existing-ci",
+      "class": "regression",
+      "command": "Run unchanged continuity workflow checks against full base-to-head range.",
+      "expected": "20/20 PASS; frozen mechanism-space runtime hashes unchanged."
+    }
+  ],
+  "known_intentional_losses": [],
+  "unintended_capability_loss": [],
+  "verification": {
+    "base_head_diff_reviewed": true,
+    "ci_result": "success",
+    "readback": true,
+    "candidate_sha": "5af9f0569bc582ef15ff55dc6f9f355de887b5fd",
+    "candidate_ci_runs": [
+      49085911471,
+      49085908390,
+      49085911486,
+      49085908376
+    ],
+    "local_continuity_steps": "20/20",
+    "scope": "Byte-identical unaffected CURRENT sections; exact archive and remote CURRENT bytes verified; five frozen runtime paths untouched. No new model behavioral pass claimed.",
+    "runtime_bytes_before": 52700,
+    "runtime_bytes_after": 35152
+  },
+  "continuity_disposition": {
+    "archive_source": "https://github.com/Misterrenok/ron-os/blob/6ba51dc82c495a64aff91b75479c1ab279532820/CURRENT.md#reasoning-architecture",
+    "original_section_sha256": "1a0bb1f1498311c6a6c05089f63798ef6e5b80ac76499611037a9212455d6705",
+    "original_section_bytes": 21037,
+    "archive_status": "ARCHIVE_EVIDENCE (exact original bytes preserved on main ancestor, not runtime truth)",
+    "items": [
+      {
+        "source": "Reasoning architecture: protocol A/B, mechanism-space and optimizer history, all old scores/contamination and activation probes",
+        "disposition": "ARCHIVE_EVIDENCE",
+        "destination": "https://github.com/Misterrenok/ron-os/blob/6ba51dc82c495a64aff91b75479c1ab279532820/CURRENT.md#reasoning-architecture; referenced frozen tests"
+      },
+      {
+        "source": "Current procedure: identity, outcome lifecycle, total value, provenance, direct/conditional routing, anti-duplication, closeout",
+        "disposition": "OWNER",
+        "destination": "PROTOCOL.md; BOOTSTRAP.md; skills/ron-work-protocol.md; skills/total-value-optimizer.md; references/domain-routing.md"
+      },
+      {
+        "source": "Targeted stale-input failure closed for combined configuration; T19 3/4 and T21/T22 not blind-scored; earlier intermediate replay failures",
+        "disposition": "OWNER",
+        "destination": "CURRENT.md compact checkpoint; exact result files and pinned archive preserve sequence"
+      },
+      {
+        "source": "Skill/Social Capital and System/XMind bridge authority",
+        "disposition": "OWNER",
+        "destination": "domains/skill-capital.md; domains/social-capital.md; projects/lifeup-system.md; system/lifeup/XMIND_STRATEGY_BRIDGE_SPEC.md; retained routing"
+      },
+      {
+        "source": "Historical personal-skill inventory 2026-09-13, global install vs repo-local distinction and obsolete personal skills",
+        "disposition": "ARCHIVE_EVIDENCE",
+        "destination": "https://github.com/Misterrenok/ron-os/blob/6ba51dc82c495a64aff91b75479c1ab279532820/CURRENT.md#reasoning-architecture; compact dated status retained; current Skills UI owns live installation"
+      },
+      {
+        "source": "Ron-confirmed autonomous composition and continuity capture; exact live-write permission gate",
+        "disposition": "OWNER",
+        "destination": "skills/ron-work-protocol.md; PROTOCOL.md; PERSON.md; compact pointer"
+      },
+      {
+        "source": "Cronometer biometric carry-forward defect, dated test readings and verified fix",
+        "disposition": "OWNER",
+        "destination": "references/integrations.md (exact export rule); tests/adaptive-causal-stress-v1.md and pinned archive (dated evidence)"
+      },
+      {
+        "source": "Prior personal nutrition skill cleanup and rollback issue #26",
+        "disposition": "ARCHIVE_EVIDENCE",
+        "destination": "https://github.com/Misterrenok/ron-os/blob/6ba51dc82c495a64aff91b75479c1ab279532820/CURRENT.md#reasoning-architecture; compact rollback pointer"
+      }
+    ]
+  }
+}
